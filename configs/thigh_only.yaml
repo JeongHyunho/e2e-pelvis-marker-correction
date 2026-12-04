@@ -1,0 +1,23 @@
+# Input variant thigh-only: thigh angles.
+feature_set: thigh_only
+model:
+  hidden_dim: 128
+  num_layers: 5
+  kernel_size: 7
+  dropout: 0.1
+training:
+  seed: 0
+  epochs: 40
+  window_size: 500
+  window_stride: 150
+  batch_size: 24
+  learning_rate: 1.732050808e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  lr_reduce_factor: 0.5
+  lr_reduce_patience: 5
+loss:
+  type: end_to_end
+  torque: true
+  torque_warmup_epochs: 3
+  smoothness_weight: 0.01

@@ -1,0 +1,22 @@
+# Training variant angle-loss-only: the inputs of the proposed model, trained without the joint-moment loss.
+feature_set: residual_knee
+model:
+  hidden_dim: 256
+  num_layers: 5
+  kernel_size: 7
+  dropout: 0.2
+training:
+  seed: 0
+  epochs: 40
+  window_size: 700
+  window_stride: 210
+  batch_size: 8
+  learning_rate: 2.0e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  lr_reduce_factor: 0.5
+  lr_reduce_patience: 5
+loss:
+  type: end_to_end
+  torque: false
+  smoothness_weight: 0.005

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "e2e-pelvis-marker-correction"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/JeongHyunho/e2e-pelvis-marker-correction"
+authors:
+  - family-names: Jeong
+    given-names: Hyunho
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Learning Soft-Tissue Artifact Correction of Alternative Pelvis Markers Through End-to-end Differentiable Inverse Kinematics and Dynamics"
+  authors:
+    - family-names: Jeong
+      given-names: Hyunho
+    - family-names: Kong
+      given-names: Kyoungchul
+  journal: "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+  year: 2026

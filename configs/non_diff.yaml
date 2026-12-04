@@ -1,0 +1,22 @@
+# Training variant non-diff: the inputs of the proposed model, trained on marker positions without IK and
+# inverse dynamics in the loop.
+feature_set: residual_knee
+model:
+  hidden_dim: 256
+  num_layers: 8
+  kernel_size: 7
+  dropout: 0.05
+training:
+  seed: 0
+  epochs: 40
+  window_size: 700
+  window_stride: 210
+  batch_size: 24
+  learning_rate: 3.464101615e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  lr_reduce_factor: 0.5
+  lr_reduce_patience: 5
+loss:
+  type: marker
+  smoothness_weight: 0.0

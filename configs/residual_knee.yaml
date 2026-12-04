@@ -1,0 +1,23 @@
+# Proposed model: marker fitting residuals and knee flexion angles as inputs.
+feature_set: residual_knee
+model:
+  hidden_dim: 192
+  num_layers: 5
+  kernel_size: 7
+  dropout: 0.1
+training:
+  seed: 0
+  epochs: 40
+  window_size: 500          # frames
+  window_stride: 150
+  batch_size: 8
+  learning_rate: 5.0e-5
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  lr_reduce_factor: 0.5     # the learning rate is multiplied by this factor
+  lr_reduce_patience: 5     # after this many epochs without a lower validation score
+loss:
+  type: end_to_end          # 'marker': train on marker positions, without IK and inverse dynamics
+  torque: true              # false: joint-angle loss only
+  torque_warmup_epochs: 3   # epochs on the joint-angle loss before the joint-moment loss is added
+  smoothness_weight: 0.005
